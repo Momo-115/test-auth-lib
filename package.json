@@ -1,0 +1,20 @@
+{
+  "name": "@acme/auth-lib",
+  "version": "4.2.0",
+  "description": "Shared authentication and authorization library for ACME services",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist"
+  },
+  "keywords": ["acme", "auth", "jwt", "authorization"],
+  "license": "PROPRIETARY",
+  "dependencies": {
+    "jsonwebtoken": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/jsonwebtoken": "^9.0.0",
+    "typescript": "^5.3.0"
+  }
+}
